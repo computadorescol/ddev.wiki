@@ -30,3 +30,8 @@ ddev exec drush pm-enable -y stage_file_proxy
 ddev exec drush cset -y stage_file_proxy.settings origin https://your-site.dev.umn.edu
 
 ddev exec drush cset -y stage_file_proxy.settings origin_dir sites/your-site.umn.edu/files
+
+Log in as an admin and reset your password:         ddev exec drush uli
+
+
+
