@@ -33,5 +33,6 @@ ddev exec drush cset -y stage_file_proxy.settings origin_dir sites/your-site.umn
 
 Log in as an admin and reset your password:         ddev exec drush uli
 
+rm -rf project.........delete a project..
 
 
